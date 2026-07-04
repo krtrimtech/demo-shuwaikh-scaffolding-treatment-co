@@ -7,7 +7,7 @@
 // ============================================
 // 1. THREE.JS - 3D INTERACTIVE BACKGROUND
 // ============================================
-(function initHeroScene() {"
+(function initHeroScene() {
   const canvas = document.getElementById('heroCanvas');
   if (!canvas) return;
 
@@ -72,9 +72,9 @@
 
     const timberGroup = new THREE.Group();
     const timbers = [];
-    const colors = [0x16a34a, 0x8b5a2b, 0x22c55e];
+    const customColors = [0x16a34a, 0x8b5a2b, 0x22c55e];
     for (let i = 0; i < 12; i++) {
-      const timber = createTimber(colors[i % colors.length]);
+      const timber = createTimber(customColors[i % customColors.length]);
       timber.position.set((Math.random() - 0.5) * 22, (Math.random() - 0.5) * 14, (Math.random() - 0.5) * 14 - 5);
       timber.rotation.set(Math.random() * Math.PI, Math.random() * Math.PI, 0);
       timberGroup.add(timber);
